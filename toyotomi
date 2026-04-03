@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gama Rezidenciale & Komerciale</title>
+
+<style>
+body { 
+  font-family: Arial; 
+  margin:0; 
+  background:linear-gradient(135deg, #0a0f3c, #111a6b);
+  color:white; 
+}
+
+/* HEADER */
+.header {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:15px;
+  background:linear-gradient(135deg, #0a0f3c, #111a6b);
+  padding:15px;
+}
+
+.logo {
+  width:120px !important;
+  height:auto;
+}
+
+.company-name {
+  font-size:26px;
+  color:white;
+}
+
+/* MAIN CONTAINER */
+.container {
+  display:flex;
+  justify-content:space-around;
+  padding:40px;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+/* COLUMN */
+.column {
+  width:40%;
+  text-align:center;
+}
+
+/* CARD */
+.card {
+  background:#e9e9e9;
+  padding:15px;
+  border-radius:15px;
+}
+
+.card img {
+  width:100%;
+  border-radius:10px;
+}
+
+/* LIST */
+h2 { color:#ccc; }
+
+ul {
+  list-style:none;
+  padding:0;
+}
+
+li {
+  margin:12px 0;
+  cursor:pointer;
+  font-size:18px;
+}
+
+li:hover { color:red; }
+
+li::before {
+  content:"❯ ";
+  color:white;
+}
+
+/* MODAL */
+.modal {
+  display:none;
+  position:fixed;
+  z-index:999;
+  left:0;
+  top:0;
+  width:100%;
+  height:100%;
+  background:white;
+}
+
+.modal img {
+  display:block;
+  margin:80px auto 10px;
+  max-width:80%;
+  border-radius:8px;
+}
+
+.modal p {
+  text-align:center;
+  font-size:18px;
+  color:black;
+  margin-top:10px;
+  white-space:pre-line;
+}
+
+.close {
+  position:absolute;
+  top:20px;
+  right:40px;
+  font-size:35px;
+  color:black;
+  cursor:pointer;
+}
+
+/* FOOTER */
+.footer {
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:15px;
+  margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <img src="C:/Users/User/Desktop/ht/images/TPCONDITIONING.jpg.jpeg" class="logo" alt=Logo TP CONDITIONING">
+  <h1 class="company-name">TP CONDITIONING<br>Kondicionime & Aspirime</h1>
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <!-- REZIDENCIALE -->
+  <div class="column">
+    <div class="card">
+      <img src="images/images (2).jpg">
+      <p style="color:black;">Rezidenciale / Apartamente, Vila</p>
+    </div>
+
+    <h2>Gama Rezidenciale</h2>
+    <ul>
+      <li onclick="openImage('images/erai.jpg', 
+null, 
+`ErAi - KONDICIONER SERIA ERAI INVERTER DC
+
+ Seria e re e kondicionerëve ErAI me teknologji të integruar të inteligjencës artificiale ofron një përvojë të personalizuar duke përshtatur funksionimin e tij me nevojat tuaja.
+Ai mbledh vazhdimisht informacion nëpërmjet mikroçipit dhe trajton në mënyrë efektive dhe fleksibël ndryshimet në temperaturën e ambientit, madhësinë e dhomës dhe ngarkesën termike, duke ju ofruar rehati absolute dhe kursime maksimale të energjisë.`
+)">
+ErAi
+</li>
+      <li onclick="openImage('images/izuru.jpg', 
+null, 
+`Izuru - KONDICIONER SERIA E INVERTERIT DC IZURU ECO II
+
+Performanca e lartë, konsumi i ulët dhe shumë funksione komforti e bëjnë Izuru Eco II një zgjedhje unike! 
+E nxitur nga nevoja për rehati absolute në hapësirë, ajo bën përshtypje me funksionet e saj inteligjente dhe teknologjinë e kontrollit të zërit! 
+Në të njëjtën kohë, filtri i ri unik HEPA 3PLUS i kombinuar me jonizuesin, filtrin fotokatalitik dhe funksionin e sterilizimit të vetë-pastrimit 55oC ofrojnë një atmosferë të pastër dhe të shëndetshme në dhomë. Shijoni një përvojë të patejkalueshme të ajrit të kondicionuar dhe rehati në hapësirë, gjatë gjithë vitit.`
+)">
+Izuru
+</li>
+      <li onclick="openImage('images/kenzo.jpg', 
+null, 
+`Kenzo - KONDICIONER SERIA KENZO ECO II DC INVERTER
+
+Kondicionerët TOYOTOMI KENZO Eco III dallohen për dizajnin e tyre modern, efikasitetin e lartë dhe konsumin e ulët të energjisë. 
+Ata kanë një sistem të shumëfishtë të filtrimit të ajrit përmes Jonizuesit, filtrave HEPA 3PLUS & Active Carbon, funksionit të sterilizimit Self Clean dhe vetëpastrimi Autoclean, duke krijuar një ndjenjë unike rehati dhe relaksi në hapësirën tuaj.`
+)">
+Kenzo
+</li>
+      <li onclick="openImage('images/kuro.jpg', 
+null, 
+`Kuro - KONDICIONER SERIA KURO INVERTER DC 
+
+Bazuar në standardet japoneze të dizajnit, ajo ka teknologji të avancuar dhe klasa të larta të energjisë A+++ në Ftohje dhe Ngrohje.
+Performanca e tij jashtëzakonisht e lartë e kombinuar me kursimin e energjisë dhe funksionet e shumta që ka, e bëjnë atë kondicionerin më të mirë të epokës së re.`
+)">
+Kuro
+</li>
+      <li onclick="openImage('images/umi.jpg', 
+null, 
+`Umi - KONDICIONER UMI ECO DC INVERTER
+
+Toyotomi UMI eko e re është projektuar me respekt për mjedisin dhe njerëzit! E nxitur nga nevoja për rehati absolute në hapësirë, ajo bën përshtypje me funksionet e saj inteligjente dhe teknologjinë e kontrollit të zërit! 
+Jonizuesi, filtri i trefishtë i sterilizimit Hepa/Ion argjendi/Biologjia, filtri i karbonit aktiv dhe funksionet e vetëpastrimit të Vetë-Pastrimit dhe Autoclean i japin dhomës një atmosferë krejtësisht të pastër, ndërkohë që sigurojnë efikasitet të lartë dhe kursim energjie.`
+)">
+Umi
+</li>
+    </ul>
+  </div>
+
+  <!-- KOMERCIALE -->
+  <div class="column">
+    <div class="card">
+      <img src="images/images (1).jpg">
+      <p style="color:black;">Ambiente Komerciale, Zyra etj..</p>
+    </div>
+
+    <h2>Gama Komerciale</h2>
+    <ul>
+      <li onclick="openImage('images/duct.jpg', 
+null, 
+`Duct - INVERTER Kanalor DC
+
+1. Ftohës R32
+2. Klasa energjetike A++/A+ 
+3. Mundësia e ajrit të pastër
+4. Pompë kondensate e integruar 1000 mm
+5. Ka një kontrollues me tela`
+)">
+Duct
+</li>
+      <li onclick="openImage('images/floor ceiling.jpg', 
+null, 
+`Floor Ceiling - INVERTER Njesi Dyshemeje, Tavani DC
+
+1. Ftohës R32
+2. Klasa energjetike A++/A+
+3. Ka një parafiltër kundër pluhurit dhe aromave të pakëndshme
+4. Ka një kontrollues wireless`
+)">
+Floor Ceiling
+</li>
+      <li onclick="openImage('images/Floor standing.jpg', 
+null, 
+`INVERTER Konsole DC
+ 
+1. Klasa energjetike A++/A+
+2. Ka një kontrollues wireless
+3. Ka një parafiltër kundër pluhurit dhe aromave të pakëndshme
+4. Teknologjia e pastrimit të plazmës së ftohtë (jonizator)
+5. Lidhja me Toyotomi Smart Clima (standarde)` ,
+)">
+Floor Standing
+</li>
+      <li onclick="openImage('images/Floor standing 1.jpg', 
+null, 
+`INVERTER Dysheme Dollap
+
+1. Klasa energjetike A/A
+2. Ka një parafiltër kundër pluhurit dhe aromave të pakëndshme
+3. Funksioni i rinisjes automatike
+4. Funksioni i dehumidifikimit
+5. Ka një kontrollues wireless`
+)">
+Floor Standing
+</li>
+      <li onclick="openImage('images/flor way cassette.jpg', 
+null, 
+`KASETA INVERTER 360° DC
+
+1. Furnizimi me ajër 360°
+2. Ftohës R32
+3. Klasa energjetike A++/A+ 
+4. Pompë kondensate e integruar 1000 mm
+5. Mundësia e ajrit të pastër
+6. Ka një kontrollues wireless`
+)">
+Four way cassette
+</li>
+      <li onclick="openImage('images/multi split.jpg', 
+null, 
+`NJESIA E JASHTME MULTI MUL-E42INV-5
+
+* Kapacitet: 42,000 BTU  
+* Deri në 5 njësi të brendshme  
+* Teknologji Inverter  
+* Kursim energjie & performancë e lartë`
+)">
+Multi Split
+</li>
+    </ul>
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="myModal" class="modal">
+  <span class="close" onclick="closeModal()">×</span>
+  <img id="modalImg1">
+  <p id="modalDesc1"></p>
+</div>
+
+<script>
+function openImage(img1, img2, desc1, desc2) {
+  document.getElementById("myModal").style.display = "block";
+  document.getElementById("modalImg1").src = img1;
+  document.getElementById("modalDesc1").textContent = desc1 || '';
+}
+
+function closeModal() {
+  document.getElementById("myModal").style.display = "none";
+}
+</script>
+
+<footer class="footer">
+  <p>📞 +355684448572</p>
+  <p>📍 Durrës</p>
+</footer>
+
+</body>
+</html>
